@@ -11,7 +11,6 @@ Time Estimated: 1 h; Taken: 1.5 h; Date Started: 2024-01-10; Date Completed: 202
 * No need to directly install either. RStudio can be run on a Docker container.
 * Containers are instances of images. Each container is a self-contained running system.
 * Command to run the Docker container once you are inside of the directory where you want to store code:
-
     ```sh
     docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
     ```

@@ -4,12 +4,12 @@ Welcome to the Gavin_Pu wiki!
 
 ## Journal Entries for Assignments
 
-1. Account Set Up
+1. [Account Set Up](wiki/1.-Account-Set-Up)
 
 ## Journal Entries for Readings
 
 <ol type="A">
     <li><a href="wiki/A.-BCB420-%E2%80%90-Computational-System-Biology:-General-Course-Prep">BCB420 - Computational System Biology: General Course Prep</a></li>
-    <li>BCB420 - Computational System Biology: R - Basics</li>
+    <li><a href="wiki/B.-BCB420-%E2%80%90-Computational-System-Biology:-R-%E2%80%90-Basics">BCB420 - Computational System Biology: R - Basics</a></li>
     <li>BCB420 - Computational System Biology: Bioinfo - Basics</li>
 </ol>

@@ -20,7 +20,6 @@ Time Estimated: 1 h; Taken: 0.5 h; Date Started: 2024-01-10; Date Completed: 202
     * Under the Progress heading, document procedures and results.
     * Under the Conclusions and Outlook heading, document any conclusions.
 * Markdown for a journal template:
-
     ```md
     **Objective**
     
@@ -42,7 +41,6 @@ Time Estimated: 1 h; Taken: 0.5 h; Date Started: 2024-01-10; Date Completed: 202
     
     Describe...
     ```
-
 * If including images, make sure they are relevant and not copyrighted.
 
 **Plagiarism and Academic Integrity**

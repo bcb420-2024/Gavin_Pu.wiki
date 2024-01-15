@@ -13,4 +13,5 @@ Welcome to the Gavin_Pu wiki!
     <li><a href="wiki/B.-BCB420-%E2%80%90-Computational-System-Biology:-R-%E2%80%90-Basics">BCB420 - Computational System Biology: R - Basics</a></li>
     <li><a href="wiki/C.-BCB420-%E2%80%90-Computational-System-Biology:-Bioinfo-%E2%80%90-Basics">BCB420 - Computational System Biology: Bioinfo - Basics</a></li>
     <li><a href="wiki/D.-The-five-pillars-of-computational-reproducibility:-bioinformatics-and-beyond">The five pillars of computational reproducibility: bioinformatics and beyond</a></li>
+    <li><a href="wiki/E.-Reproducible,-scalable,-and-shareable-analysis-pipelines-with-bioinformatics-workflow-managers">Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers</a></li>
 </ol>

@@ -5,6 +5,7 @@ Welcome to the Gavin_Pu wiki!
 ## Journal Entries for Assignments
 
 1. [Account Set Up](wiki/1.-Account-Set-Up)
+2. [Homework Assignment (Journal Entry) ‐ Docker](wiki/2.-Homework-Assignment-(Journal-Entry)-%E2%80%90-Docker)
 
 ## Journal Entries for Readings
 

@@ -1,3 +1,5 @@
+**Objective**
+
 Read "RNA sequencing: the teenage years". Take notes on it.
 
 Time Estimated: 0.5 h; Taken: 0.5 h; Date Started:2024-02-04; Date Completed: 2024-02-04

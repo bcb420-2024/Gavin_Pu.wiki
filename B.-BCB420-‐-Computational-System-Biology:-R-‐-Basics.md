@@ -61,7 +61,7 @@ Time Estimated: 1 h; Taken: 1.5 h; Date Started: 2024-01-10; Date Completed: 202
 
 * `[` - extract one or more elements
 * `[[` - extract one element
-` `$` - extract one named element
+* `$` - extract one named element
 * `order(<vector>)` - returns indices showing how to sort a vector
 
 **Control Structures of R**

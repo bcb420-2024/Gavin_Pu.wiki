@@ -1,3 +1,5 @@
+**Objective**
+
 Read "Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers". Take notes on it.
 
 Time Estimated: 0.5 h; Taken: 0.5 h; Date Started: 2024-01-14; Date Completed: 2024-01-14

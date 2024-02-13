@@ -7,6 +7,7 @@ Welcome to the Gavin_Pu wiki!
 1. [Account Set Up](wiki/1.-Account-Set-Up)
 2. [Homework Assignment (Journal Entry) ‐ Docker](wiki/2.-Homework-Assignment-(Journal-Entry)-%E2%80%90-Docker)
 3. [Homework Assignment (Journal and Wiki entry) ‐ Dataset Selection](wiki/3.-Homework-Assignment-(Journal-and-Wiki-entry)-%E2%80%90-Dataset-Selection)
+4. [Assignment #1 ‐ Data Set Selection and Initial Processing](wiki/4.-Assignment-%231-%E2%80%90-Data-Set-Selection-and-Initial-Processing)
 
 ## Journal Entries for Readings
 

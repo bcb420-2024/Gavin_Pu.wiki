@@ -2,7 +2,7 @@
 
 Read "Count-based differential expression analysis of RNA sequencing data using R and Bioconductor". Take notes on it.
 
-Time Estimated: 0.5 h; Taken: XXX h; Date Started: 2023-02-14; Date Completed: 2023-02-14
+Time Estimated: 0.5 h; Taken: 0.5 h; Date Started: 2023-02-14; Date Completed: 2023-02-14
 
 ### Progress
 

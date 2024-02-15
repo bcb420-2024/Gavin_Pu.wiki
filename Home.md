@@ -20,4 +20,5 @@ Welcome to the Gavin_Pu wiki!
     <li><a href="wiki/F.-RNA-sequencing:-the-teenage-years">RNA sequencing: the teenage years</a></li>
     <li><a href="wiki/G.-Selecting-between%E2%80%90sample-RNA%E2%80%90Seq-normalization-methods-from-the-perspective-or-their-assumptions">Selecting between‐sample RNA‐Seq normalization methods from the perspective or their assumptions</a></li>
     <li><a href="wiki/H.-A-scaling-normalization-method-for-differential-expression-analysis-of-RNA%E2%80%90seq-data">A scaling normalization method for differential expression analysis of RNA‐seq data</a></li>
+    <li><a href="wiki/I.-Count%E2%80%90based-differential-expression-analysis-of-RNA-sequencing-data-using-R-and-Bioconductor">Count‐based differential expression analysis of RNA sequencing data using R and Bioconductor</a></li>
 </ol>

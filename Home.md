@@ -22,4 +22,5 @@ Welcome to the Gavin_Pu wiki!
     <li><a href="wiki/H.-A-scaling-normalization-method-for-differential-expression-analysis-of-RNA%E2%80%90seq-data">A scaling normalization method for differential expression analysis of RNA‐seq data</a></li>
     <li><a href="wiki/I.-Count%E2%80%90based-differential-expression-analysis-of-RNA-sequencing-data-using-R-and-Bioconductor">Count‐based differential expression analysis of RNA sequencing data using R and Bioconductor</a></li>
     <li><a href="wiki/J.-edgeR-4.0:-powerful-differential-analysis-of-sequencing-data-with-expanded-functionality-and-improved-support-for-small-counts-and-larger-datasets">edgeR 4.0: powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets</a></li>
+    <li><a href="wiki/K.-Analyzing-RNA%E2%80%90seq-data-with-DESeq2">Analyzing RNA‐seq data with DESeq2</a></li>
 </ol>

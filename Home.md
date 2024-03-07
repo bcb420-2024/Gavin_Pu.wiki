@@ -9,6 +9,7 @@ Welcome to the Gavin_Pu wiki!
 3. [Homework Assignment (Journal and Wiki entry) ‐ Dataset Selection](wiki/3.-Homework-Assignment-(Journal-and-Wiki-entry)-%E2%80%90-Dataset-Selection)
 4. [Assignment #1 ‐ Data Set Selection and Initial Processing](wiki/4.-Assignment-%231-%E2%80%90-Data-Set-Selection-and-Initial-Processing)
 5. [Homework Assignment (Journal Entry) - Annotation Sources](wiki/5.-Homework-Assignment-(Journal-Entry)-%E2%80%90-Annotation-Sources)
+6. [Homework Assignment (Journal Entry) ‐ g:Profiler](wiki/6.-Homework-Assignment-(Journal-Entry)-%E2%80%90-g:Profiler)
 
 ## Journal Entries for Readings
 

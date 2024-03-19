@@ -11,6 +11,7 @@ Welcome to the Gavin_Pu wiki!
 5. [Homework Assignment (Journal Entry) - Annotation Sources](wiki/5.-Homework-Assignment-(Journal-Entry)-%E2%80%90-Annotation-Sources)
 6. [Homework Assignment (Journal Entry) ‐ g:Profiler](wiki/6.-Homework-Assignment-(Journal-Entry)-%E2%80%90-g:Profiler)
 7. [Assignment 2 ‐ Differential Gene Expression and Preliminary ORA](wiki/7.-Assignment-2-%E2%80%90-Differential-Gene-Expression-and-Preliminary-ORA)
+8. [Homework Assignment (Journal Entry) ‐ GSEA](wiki/8.-Homework-Assignment-(Journal-Entry)-%E2%80%90-GSEA)
 
 ## Journal Entries for Readings
 
@@ -28,4 +29,5 @@ Welcome to the Gavin_Pu wiki!
     <li><a href="wiki/K.-Analyzing-RNA%E2%80%90seq-data-with-DESeq2">Analyzing RNA‐seq data with DESeq2</a></li>
     <li><a href="wiki/L.-Impact-of-outdated-gene-annotations-on-pathway-enrichment-analysis">Impact of outdated gene annotations on pathway enrichment analysis</a></li>
     <li><a href="wiki/M.-Toward-a-gold-standard-for-benchmarking-gene-set-enrichment-analysis">Toward a gold standard for benchmarking gene set enrichment analysis</a></li>
+    <li><a href="wiki/N.-Gene-set-enrichment-analysis:-A-knowledge%E2%80%90based-approach-for-interpreting-genome%E2%80%90wide-expression-profiles">Gene set enrichment analysis: A knowledge‐based approach for interpreting genome‐wide expression profiles</a></li>
 </ol>

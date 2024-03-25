@@ -30,4 +30,5 @@ Welcome to the Gavin_Pu wiki!
     <li><a href="wiki/L.-Impact-of-outdated-gene-annotations-on-pathway-enrichment-analysis">Impact of outdated gene annotations on pathway enrichment analysis</a></li>
     <li><a href="wiki/M.-Toward-a-gold-standard-for-benchmarking-gene-set-enrichment-analysis">Toward a gold standard for benchmarking gene set enrichment analysis</a></li>
     <li><a href="wiki/N.-Gene-set-enrichment-analysis:-A-knowledge%E2%80%90based-approach-for-interpreting-genome%E2%80%90wide-expression-profiles">Gene set enrichment analysis: A knowledge‐based approach for interpreting genome‐wide expression profiles</a></li>
+    <li><a href="wiki/O.-Pathway-enrichment-analysis-and-visualization-of-omics-data-using-g:Profiler,-GSEA,-Cytoscape-and-EnrichmentMap">Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap</a></li>
 </ol>

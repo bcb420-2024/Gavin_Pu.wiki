@@ -12,6 +12,7 @@ Welcome to the Gavin_Pu wiki!
 6. [Homework Assignment (Journal Entry) ‐ g:Profiler](wiki/6.-Homework-Assignment-(Journal-Entry)-%E2%80%90-g:Profiler)
 7. [Assignment 2 ‐ Differential Gene Expression and Preliminary ORA](wiki/7.-Assignment-2-%E2%80%90-Differential-Gene-Expression-and-Preliminary-ORA)
 8. [Homework Assignment (Journal Entry) ‐ GSEA](wiki/8.-Homework-Assignment-(Journal-Entry)-%E2%80%90-GSEA)
+9. [Assignment 3 ‐ Dataset Pathway and Network Analysis](wiki/9.-Assignment-3-%E2%80%90-Dataset-Pathway-and-Network-Analysis)
 
 ## Journal Entries for Readings
 
